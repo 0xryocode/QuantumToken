@@ -1,0 +1,49 @@
+.header {
+  background: linear-gradient(120deg, rgba(35, 38, 59, 0.9), rgba(18, 18, 18, 0.8));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7a5af5, #2dd4bf);
+  color: #0b0b0f;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  box-shadow: 0 10px 30px rgba(122, 90, 245, 0.35);
+}
+
+.header-title {
+  margin: 0;
+  color: #f9fafb;
+  font-size: 1.4rem;
+  letter-spacing: -0.02em;
+}
+
+.header-subtitle {
+  margin: 0.1rem 0 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.95rem;
+}
